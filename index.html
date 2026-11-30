@@ -134,6 +134,7 @@ footer {
       <div><small>席番</small><strong id="seat">未登録</strong></div>
     </div>
     <p>写真提供：<strong id="provider">未登録</strong></p>
+    <p>座席情報の確度：<strong id="accuracy">未登録</strong></p>
     <p id="comment"></p>
   </div>
 </div>
@@ -152,6 +153,7 @@ const samples = [
     seat: "未登録",
     photo: "photo1.jpg",
     provider: "@MGALABO0708",
+    accuracy: "座席情報提供済み",
     comment: "ミドルスタンドから撮影したステージの見え方です。"
   },
   {
@@ -162,6 +164,7 @@ const samples = [
     seat: "未登録",
     photo: "photo2.jpg",
     provider: "@9p0Pg5P1nmZ6dt3",
+    accuracy: "一部推定",
     comment: "7LEVELから撮影したステージの見え方です。ゲート・列は写真の見え方などからの推定情報です。"
   }
 ];
@@ -188,6 +191,7 @@ function openModal(item) {
   document.getElementById("row").textContent = item.row;
   document.getElementById("seat").textContent = item.seat;
   document.getElementById("provider").textContent = item.provider;
+  document.getElementById("accuracy").textContent = item.accuracy;
   document.getElementById("comment").textContent = item.comment;
   document.getElementById("modal").style.display = "flex";
 }
