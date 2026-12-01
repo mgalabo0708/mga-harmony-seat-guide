@@ -145,6 +145,7 @@ footer {
 
 <script>
 
+
 const samples = [
   {
     id: 1, x: 83, y: 56,
@@ -166,7 +167,7 @@ const samples = [
     photo: "photo2.jpg",
     provider: "@9p0Pg5P1nmZ6dt3",
     accuracy: "一部推定",
-    comment: "7LEVELから撮影したステージの見え方です。ゲート・列は写真の見え方などからの推定情報です。"
+    comment: "7LEVELから撮影したステージの見え方です。ゲート・列は推定情報です。"
   },
   {
     id: 3, x: 27, y: 22,
@@ -211,8 +212,130 @@ const samples = [
     provider: "@koto__mga",
     accuracy: "一部推定",
     comment: "1LEVELからの見え方です。座席番号は推定情報です。"
+  },
+  {
+    id: 7, x: 23, y: 47,
+    floor: "5LEVEL",
+    block: "ミドルスタンド・GATE502",
+    row: "1列目（推定）",
+    seat: "12番（推定）",
+    photo: "photo7.jpg",
+    provider: "@YUYU1733_mga",
+    accuracy: "一部推定",
+    comment: "ミドルスタンドからの見え方です。列・座席番号は推定情報です。"
+  },
+  {
+    id: 8, x: 18, y: 40,
+    floor: "5LEVEL",
+    block: "ミドルスタンド・GATE501",
+    row: "2列目",
+    seat: "4番（推定）",
+    photo: "photo8.jpg",
+    provider: "@ir54MWmIDH0P9HO",
+    accuracy: "一部推定",
+    comment: "ミドルスタンドからの見え方です。座席番号は推定情報です。"
+  },
+  {
+    id: 9, x: 70, y: 30,
+    floor: "3LEVEL",
+    block: "GATE304",
+    row: "11列目",
+    seat: "180番（推定）",
+    photo: "photo9.jpg",
+    provider: "@chin_3uk",
+    accuracy: "一部推定",
+    comment: "3LEVELからの見え方です。座席番号は推定情報です。"
+  },
+  {
+    id: 10, x: 36, y: 86,
+    floor: "7LEVEL",
+    block: "GATE705",
+    row: "14列目",
+    seat: "110番（推定）",
+    photo: "photo10.jpg",
+    provider: "@chin_3uk",
+    accuracy: "一部推定",
+    comment: "7LEVELからの見え方です。座席番号は推定情報です。"
+  },
+  {
+    id: 11, x: 60, y: 80,
+    floor: "7LEVEL",
+    block: "GATE708（推定）",
+    row: "1列目",
+    seat: "170番（推定）",
+    photo: "photo11.jpg",
+    provider: "@Nishi_Nishi_GO",
+    accuracy: "一部推定",
+    comment: "7LEVELからの見え方です。ゲート・座席番号は推定情報です。"
+  },
+  {
+    id: 12, x: 52, y: 14,
+    floor: "1LEVEL",
+    block: "GATE103（推定）",
+    row: "17列目",
+    seat: "75番（推定）",
+    photo: "photo12.jpg",
+    provider: "@Mrs_akarinngo",
+    accuracy: "一部推定",
+    comment: "1LEVELからの見え方です。ゲート・座席番号は推定情報です。"
+  },
+  {
+    id: 13, x: 26, y: 53,
+    floor: "5LEVEL",
+    block: "ミドルスタンド・GATE502",
+    row: "4列目",
+    seat: "31番",
+    photo: "photo13.jpg",
+    provider: "@haruka1228jams",
+    accuracy: "座席情報提供済み",
+    comment: "ミドルスタンドからの見え方です。"
+  },
+  {
+    id: 14, x: 28, y: 54,
+    floor: "5LEVEL",
+    block: "ミドルスタンド・GATE503",
+    row: "4列目",
+    seat: "40番（推定）",
+    photo: "photo14.jpg",
+    provider: "@misesu_0520",
+    accuracy: "一部推定",
+    comment: "ミドルスタンドからの見え方です。座席番号は推定情報です。"
+  },
+  {
+    id: 15, x: 56, y: 89,
+    floor: "7LEVEL",
+    block: "アッパースタンド・GATE707",
+    row: "20列",
+    seat: "158番（推定）",
+    photo: "photo15.jpg",
+    provider: "@aiai_misesu",
+    accuracy: "一部推定",
+    comment: "アッパースタンドからの見え方です。座席番号は推定情報です。"
+  },
+  {
+    id: 16, x: 62, y: 8,
+    floor: "1LEVEL",
+    block: "アリーナ・GATE104",
+    row: "5列",
+    seat: "101番（推定）",
+    photo: "photo16.jpg",
+    provider: "@aiai_misesu",
+    accuracy: "一部推定",
+    comment: "アリーナからの見え方です。座席番号は推定情報です。"
+  },
+  {
+    id: 17, x: 63, y: 9,
+    floor: "1LEVEL",
+    block: "アリーナ・GATE104",
+    row: "10列目",
+    seat: "105番",
+    photo: "photo17.jpg",
+    provider: "@Ruucha_87",
+    accuracy: "座席情報提供済み",
+    comment: "アリーナからの見え方です。"
   }
 ];
+
 
 
 const map = document.getElementById("map");
